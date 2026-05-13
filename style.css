@@ -1,0 +1,146 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#ff6b6b,#ff9f43);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+
+.calculator-box{
+  width:450px;
+  background:#fff;
+  padding:40px;
+  border-radius:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+  animation:fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+.icon-box{
+  width:90px;
+  height:90px;
+  background:#ff5722;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:auto;
+  margin-bottom:20px;
+}
+
+.icon-box i{
+  color:#fff;
+  font-size:40px;
+}
+
+.calculator-box h1{
+  text-align:center;
+  margin-bottom:10px;
+  color:#222;
+}
+
+.calculator-box p{
+  text-align:center;
+  color:#666;
+  margin-bottom:30px;
+}
+
+.input-group{
+  margin-bottom:20px;
+}
+
+.input-group label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:500;
+  color:#333;
+}
+
+.input-group input,
+.input-group select{
+  width:100%;
+  padding:15px;
+  border:1px solid #ccc;
+  border-radius:12px;
+  outline:none;
+  font-size:16px;
+}
+
+.input-group input:focus,
+.input-group select:focus{
+  border-color:#ff5722;
+}
+
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:#ff5722;
+  color:#fff;
+  font-size:17px;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#e64a19;
+}
+
+.result-box{
+  margin-top:30px;
+  background:#f5f5f5;
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+  display:none;
+}
+
+.result-box h1{
+  color:#ff5722;
+  font-size:55px;
+}
+
+.result-box p{
+  margin-top:10px;
+  font-weight:500;
+}
+
+@media(max-width:500px){
+
+  .calculator-box{
+    width:100%;
+    padding:30px 20px;
+  }
+
+}

@@ -1,0 +1,92 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Course Cutoff Calculator</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://kit.fontawesome.com/4c8e1f4c2d.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="calculator-box">
+
+      <div class="icon-box">
+        <i class="fa-solid fa-graduation-cap"></i>
+      </div>
+
+      <h1>Course Cutoff Calculator</h1>
+
+      <p>
+        Select your degree and calculate cutoff instantly
+      </p>
+
+      <!-- COURSE SELECT -->
+
+      <div class="input-group">
+
+        <label>Select Degree</label>
+
+        <select id="course" onchange="showSubjects()">
+
+          <option value="">Choose Course</option>
+
+          <option value="engineering">Engineering</option>
+
+          <option value="medical">Medical</option>
+
+          <option value="arts">Arts & Science</option>
+
+          <option value="agriculture">Agriculture</option>
+
+          <option value="law">Law</option>
+
+        </select>
+
+      </div>
+
+      <!-- SUBJECTS -->
+
+      <div id="subjectsContainer"></div>
+
+      <!-- BUTTON -->
+
+      <button onclick="calculateCutoff()">
+        Calculate Cutoff
+      </button>
+
+      <!-- RESULT -->
+
+      <div class="result-box" id="resultBox">
+
+        <h2>Your Cutoff</h2>
+
+        <h1 id="cutoffResult">0</h1>
+
+        <p id="cutoffMessage"></p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
